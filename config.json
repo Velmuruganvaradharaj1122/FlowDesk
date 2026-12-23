@@ -1,0 +1,19 @@
+{
+  "name": "FlowDesk",
+  "title": "Plan a task and estimate hours",
+  "fields": [
+    "Task",
+    "Complexity (1\u20135)",
+    "Subtasks",
+    "Dependencies"
+  ],
+  "sample": [
+    "Update dashboard",
+    3,
+    4,
+    1
+  ],
+  "unit": "hours",
+  "source": "Synthetic teaching examples only. Metrics do not measure real-world performance.",
+  "kind": "number"
+}
